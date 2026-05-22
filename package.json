@@ -1,5 +1,5 @@
 {
-  "name": "@effect-anything/env-vault-tui",
+  "name": "@effect-x/envault",
   "version": "0.1.0",
   "description": "OpenTUI password manager for discovering and editing dotenv files across single repositories and monorepos.",
   "keywords": [
@@ -10,17 +10,17 @@
     "password-manager",
     "typescript"
   ],
-  "homepage": "https://github.com/effect-anything/env-vault-tui#readme",
+  "homepage": "https://github.com/effect-anything/envault#readme",
   "bugs": {
-    "url": "https://github.com/effect-anything/env-vault-tui/issues"
+    "url": "https://github.com/effect-anything/envault/issues"
   },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/effect-anything/env-vault-tui.git"
+    "url": "git+https://github.com/effect-anything/envault.git"
   },
   "bin": {
-    "env-vault": "./dist/bin.js"
+    "envault": "./dist/bin.js"
   },
   "files": [
     "dist",
@@ -32,7 +32,7 @@
   "sideEffects": false,
   "types": "./dist/bin.d.ts",
   "exports": {
-    "./cli": "./dist/bin.js",
+    "./bin": "./dist/bin.js",
     "./*": "./*"
   },
   "publishConfig": {
