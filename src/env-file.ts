@@ -1,5 +1,5 @@
 import { config as dotenvConfig, set as dotenvSet } from "@dotenvx/dotenvx";
-import { Effect, Layer, Schema, ServiceMap } from "effect";
+import { Effect, Layer, Schema, Context } from "effect";
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import type {
@@ -16,7 +16,7 @@ export class EnvFileError extends Schema.TaggedErrorClass<EnvFileError>()("EnvFi
   message: Schema.String,
 }) {}
 
-export class EnvFileService extends ServiceMap.Service<
+export class EnvFileService extends Context.Service<
   EnvFileService,
   {
     readonly scan: (
@@ -36,7 +36,7 @@ export class EnvFileService extends ServiceMap.Service<
 >()("EnvFileService") {}
 
 export declare namespace EnvFileService {
-  export type Methods = ServiceMap.Service.Shape<typeof EnvFileService>;
+  export type Methods = Context.Service.Shape<typeof EnvFileService>;
 }
 
 const skipDirectories = new Set([
