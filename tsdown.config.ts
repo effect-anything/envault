@@ -25,12 +25,15 @@ export default defineConfig({
     mangle: true,
   },
   treeshake: true,
-  target: ["node", "esnext"],
+  target: ["node24", "esnext"],
   loader: {
     // OpenTUI imports these assets with `{ with: { type: "file" } }`
     // and expects the bundled output to expose emitted file paths.
     ".scm": "copy",
     ".wasm": "copy",
+  },
+  deps: {
+    neverBundle: ["bun", /^bun:/],
   },
   ignoreWatch: [
     ".git",
