@@ -83,6 +83,14 @@
     "tsdown": "^0.22.0",
     "vitest": "^4.1.7"
   },
+  "optionalDependencies": {
+    "@opentui/core-darwin-arm64": "0.2.15",
+    "@opentui/core-darwin-x64": "0.2.15",
+    "@opentui/core-linux-arm64": "0.2.15",
+    "@opentui/core-linux-x64": "0.2.15",
+    "@opentui/core-win32-arm64": "0.2.15",
+    "@opentui/core-win32-x64": "0.2.15"
+  },
   "engines": {
     "bun": ">=1.3.10",
     "node": ">=24"
