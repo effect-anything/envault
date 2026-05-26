@@ -1,6 +1,6 @@
 {
   "name": "@effect-x/envault",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "OpenTUI password manager for discovering and editing dotenv files across single repositories and monorepos.",
   "keywords": [
     "dotenv",
